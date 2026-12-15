@@ -23,3 +23,4 @@ The starter project comes with a ***/dbtest*** endpoint to confirm the database 
 Clone the repository and open the project in Visual Studio (VS).
 
 Run the project using VS and navigate to the /swagger URL. There is a single /dbtest endpoint you can attempt. If the database can successfully connect, a "Connected" message appears as a response. 
+test
